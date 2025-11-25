@@ -1,0 +1,8 @@
+{
+  "name": "zeelee",
+  "description": "A smart social utility platform connecting people, needs, and opportunities using AI.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
